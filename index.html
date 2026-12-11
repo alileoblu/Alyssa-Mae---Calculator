@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everyday Calculator | Alyssa Mae B. Cabug</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <a class="back-link" href="../alyssa-live-cv/index.html">← Back to CV</a>
+        <p class="eyebrow">PROJECT 001 · INTERACTIVE TOOL</p>
+        <h1>Everyday<br><span>Calculator.</span></h1>
+        <p class="intro">A simple, responsive calculator built with HTML, CSS, and JavaScript.</p>
+        <section class="calculator-shell" aria-label="Calculator">
+            <div class="calc-display">
+                <div id="calcExpression" class="calc-expression"></div>
+                <output id="calcResult" aria-live="polite">0</output>
+            </div>
+            <div class="calc-keys">
+                <button class="key key-light" data-action="clear">AC</button>
+                <button class="key key-light" data-action="delete">DEL</button>
+                <button class="key key-teal" data-action="percent">%</button>
+                <button class="key key-teal" data-value="/">÷</button>
+                <button class="key" data-value="7">7</button>
+                <button class="key" data-value="8">8</button>
+                <button class="key" data-value="9">9</button>
+                <button class="key key-teal" data-value="*">×</button>
+                <button class="key" data-value="4">4</button>
+                <button class="key" data-value="5">5</button>
+                <button class="key" data-value="6">6</button>
+                <button class="key key-teal" data-value="-">−</button>
+                <button class="key" data-value="1">1</button>
+                <button class="key" data-value="2">2</button>
+                <button class="key" data-value="3">3</button>
+                <button class="key key-teal" data-value="+">+</button>
+                <button class="key key-zero" data-value="0">0</button>
+                <button class="key" data-value=".">.</button>
+                <button class="key key-equals" data-action="equals">=</button>
+            </div>
+        </section>
+        <p class="hint">Keyboard support: numbers, + − × ÷, Enter, Backspace, Esc, and %.</p>
+    </main>
+    <script src="calculator.js"></script>
+</body>
+</html>
